@@ -21,7 +21,7 @@ author_profile: true
   </p>
    <p> Neuromorphic Sensing and Multisensory Fusion in Creative Media and Arts <br> 
     <a href="https://im-schimmer-konzert.base44.app/">Im Schimmer – Konzert & Live-Experiment mit neuromorphen Kameras und multimodaler Sensofusion.</a><br>
-	   <a href="https://github.com/caxenie/cristianaxenie.github.io/raw/master/files/CristianAxenie-OhmJournal_Beitrag.png">Article</a><br><br> 
+	   <a href="https://github.com/caxenie/cristianaxenie.github.io/raw/master/files/AXENIE 2026 Im Schimmer – Konzert & Live-Experiment - Deutsches Museum Nürnberg - Deutsches Museum.pdf">Article Deutsches Museum</a><br><br>  <a href="https://github.com/caxenie/cristianaxenie.github.io/raw/master/files/2026 SPICES Lab AXENIE DISC Im Schimmer – Konzert & Live-Experiment - Deutsches Museum Nürnberg - Deutsches Museum.pdf">Article Project Website</a><br><br> 
   </p>
    <p> EMAP Residency: Computational Intelligence and Creative Art Media Installations <br> 
     <a href="https://emare.eu/artists/calin-segal">EMAP Residency: Călin Segal in collaboration with Prof. Dr. Cristian Axenie, This Land Is My Land — A Cartographic Experiment in Sovereign Desire (2026)</a><br>
