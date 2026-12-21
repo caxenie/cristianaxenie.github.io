@@ -23,6 +23,6 @@ Cristian Axenie is Professor of AI and a seasoned researcher with 15+ years of a
 
 *[Research approach](https://cristianaxenie.info/portfolio/)*
 
-Dr Axenie's research agenda centres on efficient artificial intelligence techniques and systems for TinyML and Neuromorphic Engineering systems design. More precisely, Dr Axenie is combining mathematical modelling, control theory, data fusion, machine learning, and simulation to design, implement, and deploy efficient intelligent embedded and edge compute systems across [domains](https://cristianaxenie.info/portfolio/).
+Dr Axenie's research agenda centres on efficient artificial intelligence techniques and systems for TinyML and Neuromorphic Engineering systems design. More precisely, Dr Axenie is combining mathematical modelling, control theory, data fusion, machine learning, and simulation to design, implement, and deploy efficient high-reliability intelligent embedded and edge compute systems across [domains](https://cristianaxenie.info/portfolio/).
 
 ![image](https://github.com/caxenie/cristianaxenie.github.io/raw/master/files/research-approach.png)
