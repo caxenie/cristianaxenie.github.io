@@ -9,12 +9,9 @@ redirect_from:
 ---
 <meta content="index" name="robots" />
 
-# Cristian Axenie
+<div class="shortdescription">Cristian Axenie is a Romanian-German computer scientist, currently Professor of Artificial Intelligence (TH Nürnberg) and Group Leader at the Fraunhofer Institute for Integrated Circuits IIS</div>
 
-<div class="shortdescription">Romanian-German computer scientist — Professor of Artificial Intelligence (TH Nürnberg), Group Leader at Fraunhofer Institute for Integrated Circuits IIS</div>
-
-<table class="infobox"><tr><th colspan="2" class="infobox-title">Cristian Axenie</th></tr>
-<tr><td colspan="2" class="infobox-image"><img src="https://cristianaxenie.info/images/profile.png" alt="Cristian Axenie" width="220"><div class="infobox-caption">Axenie (2026)</div></td></tr>
+<table class="infobox"><tr><th colspan="2" class="infobox-title"></th></tr>
 <tr><th scope="row">Alma mater</th><td>Dunărea de Jos University of Galați (B.Sc. 2009, M.Sc. 2011)<br>Technical University of Munich (Dr.-Ing. 2016, <i>summa cum laude</i>)</td></tr>
 <tr><th scope="row">Known for</th><td>Neuromorphic computing, spiking neural networks, TinyML, data fusion, computational oncology, applied antifragility</td></tr>
 <tr><th scope="row">Awards</th><td>Springer Best Paper Award ISMCO 2020; Best Student Poster ISEA 2024; 1st Prize Merck “Future of AI” 2019; 1st Prize BMW Automotive Hackdays 2016; Outstanding Reviewer, J. Neural Engineering; Fraunhofer ATTRACT Grant 2025 (full list below)</td></tr>
@@ -23,7 +20,6 @@ redirect_from:
 <tr><th scope="row">Institutions</th><td>Technische Hochschule Nürnberg (2023–, High Tech Agenda Bayern Professor of AI)<br>Fraunhofer IIS (2025–, Group Leader Neuromorphic Computing Solutions)<br>Huawei Research Center Munich (2017–2023)<br>AUDI Konfuzius-Institut Ingolstadt Lab / TH Ingolstadt (2017–2023)<br>TU Munich (2011–2017)</td></tr>
 <tr><th scope="row">Thesis</th><td>“Synthesis of Distributed Cognitive Systems: Interacting Computational Maps for Multisensory Fusion” (2016)</td></tr>
 <tr><th scope="row">Doctoral advisor</th><td>Jörg Conradt</td></tr>
-<tr><th scope="row">Website</th><td>https://cristianaxenie.info</td></tr>
 </table>
 
 Cristian Axenie is a Romanian-German computer scientist. He is [Professor of Artificial Intelligence](https://www.th-nuernberg.de/en/person/axenie-cristian/), a chair founded by the [High Tech Agenda Bayern](https://www.hightechagenda.de/experte/prof-dr-cristian-axenie/), and Research Group Leader of the [SPICES Lab](https://www.th-nuernberg.de/fakultaeten/in/forschung/cognitive-neurocomputing/) at the [Technische Hochschule Nürnberg Georg Simon Ohm](https://www.th-nuernberg.de/) (TH Nürnberg) in Nuremberg, Germany. At the same time, he is Group Leader of the Neuromorphic Computing Solutions team at the [Fraunhofer Institute for Integrated Circuits (IIS)](https://www.iis.fraunhofer.de/de/ff/kom/ki/snn.html), funded by a prestigious [Fraunhofer ATTRACT research grant](https://www.fraunhofer.de/en/jobs-and-career/professionals/fraunhoferattract-funding-program.html).
@@ -49,7 +45,7 @@ His research has been disseminated in 50+ [peer-reviewed publications](https://c
 
 ## Early life and education
 
-Axenie was born on 14 April 1986 in Galați, Romania. He earned a B.Sc. in Automation and Industrial Informatics (2005–2009, top 1%) and an M.Sc. in Advanced Control Engineering and Robotics / AI (2009–2011, top 1%) at [Dunărea de Jos University of Galați (UGAL)](https://ugal.ro/), while working as a software engineer at Wind River Systems, Romania (2009–2011), interning at Freescale Semiconductor (NXP) in 2008, and lecturing at UGAL (2009–2010). He received a University of Galați Performance Scholarship (€100/month, 2006–2009) and the Bavarian Elite Research PhD Scholarship (2012, ~€120,000 over 4 years, Bavarian Ministry of Sciences). He was a research associate in Neuroscientific Systems Theory at the [Technical University of Munich (TUM)](https://www.tum.de/) (2011–2016) and received his Dr.-Ing. (DrEngSc) in Neuroscience and Robotics, summa cum laude, on 15 April 2016, for the thesis *“Synthesis of Distributed Cognitive Systems: Interacting Computational Maps for Multisensory Fusion”* (advisor: Jörg Conradt). He was a postdoctoral fellow at TUM's Neuroengineering Competence Center (H2020 Human Brain Project, part-time, 2016–2017), held the Leonhard Lorenz-Stiftung Prize/Fellowship (TUM, 2013, €7,000), completed the Fraunhofer Software Campus innovation road-mapping programme (2019), the NVIDIA Deep Learning Institute workshop (2017), and the Oxford Entrepreneurship: Venture Creation Programme at Saïd Business School, University of Oxford (26 Jan – 9 Mar 2022).
+Axenie was born in Galați, Romania. He earned a B.Sc. in Automation and Industrial Informatics (2005–2009, top 1%) and an M.Sc. in Advanced Control Engineering and Robotics / AI (2009–2011, top 1%) at [Dunărea de Jos University of Galați (UGAL)](https://ugal.ro/), while working as a software engineer at Wind River Systems, Romania (2009–2011), interning at Freescale Semiconductor (NXP) in 2008, and lecturing at UGAL (2009–2010). He received a University of Galați Performance Scholarship (€100/month, 2006–2009) and the Bavarian Elite Research PhD Scholarship (2012, ~€120,000 over 4 years, Bavarian Ministry of Sciences). He was a research associate in Neuroscientific Systems Theory at the [Technical University of Munich (TUM)](https://www.tum.de/) (2011–2016) and received his Dr.-Ing. (DrEngSc) in Neuroscience and Robotics, summa cum laude, on 15 April 2016, for the thesis *“Synthesis of Distributed Cognitive Systems: Interacting Computational Maps for Multisensory Fusion”* (advisor: Jörg Conradt). He was a postdoctoral fellow at TUM's Neuroengineering Competence Center (H2020 Human Brain Project, part-time, 2016–2017), held the Leonhard Lorenz-Stiftung Prize/Fellowship (TUM, 2013, €7,000), completed the Fraunhofer Software Campus innovation road-mapping programme (2019), the NVIDIA Deep Learning Institute workshop (2017), and the Oxford Entrepreneurship: Venture Creation Programme at Saïd Business School, University of Oxford (26 Jan – 9 Mar 2022).
 
 ## Career
 
@@ -128,7 +124,7 @@ At TH Nürnberg (every term since 2023): Neuromorphic Intelligence, TinyML, Data
 
 ## Outreach and personal life
 
-TEDx speaker at TEDxCalea Domnească, Galați (2017); expert speaker at Lions Club Übersee “Künstliche Intelligenz im Fokus”, Gut Ising (2018); ran the Berlin Marathon 2016 raising €360 for Action Against Hunger; keynote “Neuromorphic Computing” at IEEE INTELEC 2026 (Nuremberg); three Alan Turing Institute Phi-ML seminars (2022/2023); IFA Berlin 2024 “TinyAI — The AI goes on a diet”; Siemens Research & Innovation Ecosystem Conference 2025 (AI and Sustainability); co-organised the Workshop on AI and Sustainability at TH Nürnberg (29–30 Oct 2026); art-science collaboration with Călin Segal (EMAP/Ars Electronica 2026), and Fiona Zimmermann for “Im Schimmer” concert at the Deutsches Museum Nürnberg, July 2026 using neuromorphic multisensory fusion of audience.
+TEDx speaker at TEDxCalea Domnească, Galați (2017); expert speaker at Lions Club Übersee “Künstliche Intelligenz im Fokus”, Gut Ising (2018); ran the Berlin Marathon 2016 raising €360 for Action Against Hunger; keynote “Neuromorphic Computing” at IEEE INTELEC 2026 (Nuremberg); three Alan Turing Institute Phi-ML seminars (2022/2023); IFA Berlin 2024 “TinyAI — The AI goes on a diet”; Siemens Research & Innovation Ecosystem Conference 2025 (AI and Sustainability); co-organised the Workshop on AI and Sustainability at TH Nürnberg (29–30 Oct 2026); art-science collaboration with Călin Segal (EMAP/Ars Electronica 2026), and Fiona Zimmermann for “Im Schimmer” concert at the Deutsches Museum Nürnberg, July 2026 using neuromorphic multisensory fusion of audience behavior.
 
 ## References
 
