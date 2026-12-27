@@ -9,6 +9,9 @@ author_profile: true
 
 Welcome to the _**S**ensorimotor **P**rocessing, **I**ntelligence, and **C**ontrol in **E**dge compute **S**ystems_ (**SPICES**) Lab, led by [Prof. Dr. Cristian Axenie](https://www.th-nuernberg.de/person/axenie-cristian/). We are a research laboratory within the [AI Center](https://ki-zentrum.bayern/team/) and [Computer Science Department](https://www.th-nuernberg.de/en/faculties/in/) at the [Technische Hochschule Nürnberg / Nuremberg Institute of Technology](https://www.th-nuernberg.de/en/) in Germany. We are sponsored by the Professorship for Artificial Intelligence for Heterogeneous Sensory Data under the prestigious [High Tech Agenda Bayern](https://www.hightechagenda.de/experte/prof-dr-cristian-axenie/).
 
+<img width="1030" height="1128" alt="IMG_2591" src="https://github.com/user-attachments/assets/59fb0bed-139e-420c-b468-e1017532d9cd" />
+
+
 {% include base_path %}
 
 Research agenda
