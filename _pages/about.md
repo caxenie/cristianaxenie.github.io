@@ -65,7 +65,7 @@ At Fraunhofer IIS, the Neuromorphic Computing Solutions group works on **spiking
 
 His projects include ANTIFRAGILITY, CALSIM, PHIML, BIOPHYLEARN, BIOMECHS, PRECISION, PROMISE, PERSEUS, ENVISAS, VIRTOOAR, NEURAEV, STREAMING, NEUROBOTICS, SENSSYS, INCOMAPS, ARTEMIC ([projects page](https://cristianaxenie.info/portfolio/)), plus the funded projects NEMAISIS, NeuroPower, SCIROCCO, GLIMPSE, ENERG1A, SPIDER (see Grants).
 
-## Awards and honors
+## Awards and Honors
 
 - **2026** — Certificate of Appreciation as Steering Committee Member 2025–2026 of the UN/ITU AI4GOOD Impact Initiative
 - **2025** — Fraunhofer ATTRACT Research Grant awardee, Fraunhofer IIS
@@ -89,7 +89,7 @@ Additional recognition: WIRED coverage of the “HearSee” prototype at Hack th
 
 ## Grants and funding
 
-Personal/consortium grants total **≈ €3.75 M + US$ 300 k**, plus the institutional DFG Forschungsimpuls FIP 160 with a total volume of **€5.0 M** (Axenie co-PI share €656,000, included below).
+Personal/consortium grants total **≈ €3.75 M + US$ 300 k**.
 
 | Period | Funder / programme | Project | Amount |
 |--------|--------------------|---------|--------|
@@ -128,7 +128,7 @@ At TH Nürnberg (every term since 2023): Neuromorphic Intelligence, TinyML, Data
 
 ## Outreach and personal life
 
-He is married with two children. TEDx speaker at TEDxCalea Domnească, Galați (2017); expert speaker at Lions Club Übersee “Künstliche Intelligenz im Fokus”, Gut Ising (2018); ran the Berlin Marathon 2016 raising €360 for Action Against Hunger; keynote “Neuromorphic Computing” at IEEE INTELEC 2026 (Nuremberg); three Alan Turing Institute Phi-ML seminars (2022/2023); IFA Berlin 2024 “TinyAI — The AI goes on a diet”; Siemens Research & Innovation Ecosystem Conference 2025 (AI and Sustainability); co-organised the Workshop on AI and Sustainability at TH Nürnberg (29–30 Oct 2026); art-science collaboration with Călin Segal (EMAP/Ars Electronica 2026, “Im Schimmer” concert at the Deutsches Museum Nürnberg, July 2026).
+TEDx speaker at TEDxCalea Domnească, Galați (2017); expert speaker at Lions Club Übersee “Künstliche Intelligenz im Fokus”, Gut Ising (2018); ran the Berlin Marathon 2016 raising €360 for Action Against Hunger; keynote “Neuromorphic Computing” at IEEE INTELEC 2026 (Nuremberg); three Alan Turing Institute Phi-ML seminars (2022/2023); IFA Berlin 2024 “TinyAI — The AI goes on a diet”; Siemens Research & Innovation Ecosystem Conference 2025 (AI and Sustainability); co-organised the Workshop on AI and Sustainability at TH Nürnberg (29–30 Oct 2026); art-science collaboration with Călin Segal (EMAP/Ars Electronica 2026, “Im Schimmer” concert at the Deutsches Museum Nürnberg, July 2026).
 
 ## References
 
