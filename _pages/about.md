@@ -91,22 +91,22 @@ Additional recognition: WIRED coverage of the “HearSee” prototype at Hack th
 
 Personal/consortium grants total **≈ €3.75 M + US$ 300 k**, plus the institutional DFG Forschungsimpuls FIP 160 with a total volume of **€5.0 M** (Axenie co-PI share €656,000, included below).
 
-| Period | Funder / programme | Project | Amount | Grant no. |
-|--------|--------------------|---------|--------|-----------|
-| 2025–2030 | Fraunhofer-Gesellschaft — **Fraunhofer ATTRACT** | NEMAISIS — neuromorphic AI for streamlined industrial solutions (group leader, Fraunhofer IIS) | €2.1 M (€2,074,150 per Förderbescheid) | Attract 40-11894 |
-| 2026–2031 | **DFG — Forschungsimpuls FIP 160** (co-PI; institutional volume €5.0 M) | SPEECHES — speech processing in health and social sciences, TH Nürnberg | €656,000 | FIPNr 160/1, ProjNr 549142762 |
-| 2025–2027 | **Staedtler Stiftung** | NeuroPower — neuromorphic systems for power conversion | €198,000 (€198,340 per letter) | WW/ar 09/25 |
-| 2027–2030 | **BayVFP Digitalisierung/IKT** (Bayer. Staatsministerium für Wirtschaft, Landesentwicklung und Energie) | GLIMPSE — graph-based lightweight multisensory fusion with physics-informed state estimation | €178,160 | DIK-2610-0038 |
-| 2027–2030 | BayVFP Digitalisierung/IKT | ENERG1A/ENERGIA — efficient neuromorphic embedded regulators for industrial actuators | €160,660 | DIK-2610-0025 |
-| 2019–2021 | **ZIM — BMWi** | PERSEUS — enhanced-reality sport exercise platform | €175,000 | — |
-| 2025 | **BMBF — FMD** / quantum & neuromorphic computing with Fraunhofer IIS | neuromorphic computing platform | €123,000 | 16ME0829K |
-| 2012–2016 | Bavarian Elite Research PhD Scholarship (StMWK) | PhD funding, TUM | ~€120,000 | — |
-| 2025 | **BayIntAn fellowship** (Bayerische Forschungsallianz; ETH Zurich, IIT Genova, Univ. Groningen) | SCIROCCO — neuromorphic control-systems platform | €7,700 (€7,333 per letter) | BayIntAn_THN_2025_24 |
-| 2017 | BayIntAn fellowship (ETH Zurich, UC Irvine) | neuromorphic sensorimotor adaptation platform | €5,000 | — |
-| 2016 | BayIntAn fellowship (Univ. Waterloo, Univ. Manchester) | neurorobotics cooperation | €10,000 | — |
-| 2022–2024 | **ETH Zurich–Huawei TETF** (PI) | ANTIGONES — antifragile optimization of nonlinear high-scale systems | US$ 300,000 | — |
-| 2013 | Leonhard Lorenz-Stiftung fellowship (TUM) | novel ideas in neurotechnology | €7,000 | — |
-| 2013 | Science Network of Biomimetic and Biohybrid Systems (×2) | CapoCaccia & Telluride workshop workgroups | 2 × €2,500 | — |
+| Period | Funder / programme | Project | Amount |
+|--------|--------------------|---------|--------|
+| 2025–2030 | Fraunhofer-Gesellschaft — **Fraunhofer ATTRACT** | NEMAISIS — neuromorphic AI for streamlined industrial solutions (group leader, Fraunhofer IIS) | €2.1 M (€2,074,150 per Förderbescheid) |
+| 2026–2031 | **DFG — Forschungsimpuls FIP 160** (co-PI; institutional volume €5.0 M) | SPEECHES — speech processing in health and social sciences, TH Nürnberg | €656,000 |
+| 2025–2027 | **Staedtler Stiftung** | NeuroPower — neuromorphic systems for power conversion | €198,000 (€198,340 per letter) |
+| 2027–2030 | **BayVFP Digitalisierung/IKT** (Bayer. Staatsministerium für Wirtschaft, Landesentwicklung und Energie) | GLIMPSE — graph-based lightweight multisensory fusion with physics-informed state estimation | €178,160 | 
+| 2027–2030 | BayVFP Digitalisierung/IKT | ENERG1A/ENERGIA — efficient neuromorphic embedded regulators for industrial actuators | €160,660 |
+| 2019–2021 | **ZIM — BMWi** | PERSEUS — enhanced-reality sport exercise platform | €175,000 | 
+| 2025 | **BMBF — FMD** / quantum & neuromorphic computing with Fraunhofer IIS | neuromorphic computing platform | €123,000 | 
+| 2012–2016 | Bavarian Elite Research PhD Scholarship (StMWK) | PhD funding, TUM | ~€120,000 | 
+| 2025 | **BayIntAn fellowship** (Bayerische Forschungsallianz; ETH Zurich, IIT Genova, Univ. Groningen) | SCIROCCO — neuromorphic control-systems platform | €7,700 (€7,333 per letter) | 
+| 2017 | BayIntAn fellowship (ETH Zurich, UC Irvine) | neuromorphic sensorimotor adaptation platform | €5,000 |
+| 2016 | BayIntAn fellowship (Univ. Waterloo, Univ. Manchester) | neurorobotics cooperation | €10,000 |
+| 2022–2024 | **ETH Zurich–Huawei TETF** (PI) | ANTIGONES — antifragile optimization of nonlinear high-scale systems | US$ 300,000 | 
+| 2013 | Leonhard Lorenz-Stiftung fellowship (TUM) | novel ideas in neurotechnology | €7,000 |
+| 2013 | Science Network of Biomimetic and Biohybrid Systems (×2) | CapoCaccia & Telluride workshop workgroups | 2 × €2,500 | 
 
 ## Editorial work and professional service
 
@@ -146,4 +146,4 @@ He is married with two children. TEDx speaker at TEDxCalea Domnească, Galați (
 - [GitHub](https://github.com/caxenie) · [LinkedIn](https://www.linkedin.com/in/caxenie) · [NUEDIGITAL](https://nuernberg.digital/en/users/axenie-cristian) · [Green Software Foundation directory](https://directory.greensoftware.foundation/committees/green-ai-committee/)
 - [SPICES Lab / Cognitive Neurocomputing, TH Nürnberg](https://www.th-nuernberg.de/fakultaeten/in/forschung/cognitive-neurocomputing/) · [Applied Antifragility Research Group](https://www.antifragility.science/) · [Neuromorphic Computing Labs Northern Bavaria](https://neurocomp-labs.de/)
 
-<div class="categories"><b>Categories:</b> 1986 births · Living people · Romanian computer scientists · German computer scientists · Technical University of Munich alumni · Dunărea de Jos University of Galați alumni · Artificial intelligence researchers · Neuromorphic computing researchers · People from Galați · Professors at Technische Hochschule Nürnberg · Fraunhofer IIS people · IEEE Senior Members</div>
+
