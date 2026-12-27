@@ -10,8 +10,9 @@ redirect_from:
 <meta content="index" name="robots" />
 
 <div class="shortdescription">Cristian Axenie is a Romanian-German computer scientist, currently Professor of Artificial Intelligence (TH Nürnberg) and Group Leader at the Fraunhofer Institute for Integrated Circuits IIS</div>
-
-<table class="infobox"><tr><th colspan="2" class="infobox-title"> </th></tr>
+  
+<table class="infobox"><tr><th colspan="2" class="infobox-title">Cristian Axenie</th></tr>
+<tr><td colspan="2" class="infobox-image"><img src="https://cristianaxenie.info/images/profile.png" alt="Cristian Axenie" width="220"><div class="infobox-caption">Axenie (2026)</div></td></tr>
 <tr><th scope="row">Alma mater</th><td>Dunărea de Jos University of Galați (B.Sc. 2009, M.Sc. 2011)<br>Technical University of Munich (Dr.-Ing. 2016, <i>summa cum laude</i>)</td></tr>
 <tr><th scope="row">Known for</th><td>Neuromorphic computing, Spiking neural networks, TinyML, Data fusion, Computational oncology, Applied antifragility, Embedded systems, AI Retrofitting</td></tr>
 <tr><th scope="row">Awards</th><td>Springer Best Paper Award ISMCO 2020; Best Student Poster ISEA 2024; 1st Prize Merck “Future of AI” 2019; 1st Prize BMW Automotive Hackdays 2016; Outstanding Reviewer, J. Neural Engineering; Fraunhofer ATTRACT Grant 2025 (full list below)</td></tr>
