@@ -3,6 +3,9 @@ main:
 
   - title: "SPICES Lab"
     url: /spiceslab/
+
+  - title: "NCS Lab"
+    url: /ncslab/
     
   - title: "Publications"
     url: /publications/
