@@ -154,7 +154,7 @@ redirect_from:
 <p><a id="sec-9"></a></p>
 <h2 id="9-community-charity">9. Community &amp; charity</h2>
 <ul>
-<li>Berlin Marathon 2016 — fundraising for Action Against Hunger (Aktion gegen den Hunger) via Alvarum: €360 raised from 19 donors (45% of €800 target).</li>
+<li>Berlin Marathon 2016 — fundraising for Action Against Hunger (Aktion gegen den Hunger) via Alvarum.</li>
 </ul>
 <p><a id="sec-10"></a></p>
 <h2 id="10-chronological-timeline">10. Chronological timeline</h2>
